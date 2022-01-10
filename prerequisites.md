@@ -6,7 +6,7 @@ Though our project will consist of all three of these core languages, most of ou
 
 ## [JavaScript](https://developer.mozilla.org/en-US/docs/Web/javascript)
 
-I've put together some [JavaScript](https://netart.rocks/uchicago/netart2/js-basics.html) notes for my Internet Art II course which review all the core concepts of programming. If the concepts netnet walks you through in those examples are entirely new to you, then I suggest also watching [the video playlist](https://www.youtube.com/playlist?list=PLoQrXDiSBWYEVkKxjyFRWkACP9LoPzKqH) I put together for the first JS assignment in my Internet Art II, where I explain all those concepts in a bit more depth. (NOTE: you'll need to have [nodejs](https://nodejs.org/) installed)
+I've put together some [JavaScript](https://netart.rocks/uchicago/netart2/js-basics.html) notes for my Internet Art II course which review all the core concepts of programming. If the concepts netnet walks you through in those examples are entirely new to you, then I suggest also watching [the JS Intro video playlist](https://www.youtube.com/playlist?list=PLoQrXDiSBWYEVkKxjyFRWkACP9LoPzKqH) I put together for the first JS assignment in my Internet Art II, where I explain all those concepts in a bit more depth. (NOTE: you'll need to have [nodejs](https://nodejs.org/) installed)
 
 ## [Versioning](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/GitHub)
 
