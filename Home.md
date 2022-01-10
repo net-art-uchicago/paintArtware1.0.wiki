@@ -8,4 +8,5 @@ On this Wiki you'll find a collection class notes, reference and documentation. 
 - [class syllabus](https://netart.rocks/uchicago/artware/Collab%20Artware%20(Winter%202022).pdf)
 - [required materials](class-materials)
 - [prerequisites](prerequisites)
+- [A Brief Introduction to Artware (Software Art)](artware)
 
