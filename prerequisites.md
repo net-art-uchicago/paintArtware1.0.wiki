@@ -1,13 +1,13 @@
 Before we begin working collaboratively on our Web based drawing tool we need to make sure we're all up to speed on the tools (code editor, Web browser and git/GitHub) which we'll be using to produce our work this quarter, as well as the Web's 3 core coding languages, which are HTML (hypertext markup language), CSS (cascading style sheets) and JS (JavaScript). Below are a "choose your own" set of tutorials which cover the necessary background:
 
-**HTML && CSS**
+## [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML) && [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
 Though our project will consist of all three of these core languages, most of our code will likely be written in JavaScript as that's the language we use to create the logic for our web applications. That said, if you choose to work on tasks that will require changing the structure or design of the app, a solid understanding of HTML and CSS will be necessary. Start by reviewing the basics of [HTML](https://netnet.studio/?ex=48) and [CSS](https://netnet.studio/?ex=49) with netnet. If that's all stuff you already know (or if it seems simple enough to get the hang of) then move onto the JavaScript links below. If not, consider watching my [Internet Art crash course](https://www.youtube.com/watch?list=PLoQrXDiSBWYEBMAhY-IkChuaUJ3_lE04o&v=n44uu9gCpvg) video playlist to get up to speed with all the basics.
 
-**JavaScript**
+## [JavaScript](https://developer.mozilla.org/en-US/docs/Web/javascript)
 
 I've put together some [JavaScript notes](https://netart.rocks/uchicago/netart2/js-basics.html) for my Internet Art II course which review all the core concepts of programming. If the concepts netnet walks you through in those examples are entirely new to you, then I suggest also watching [the video playlist](https://www.youtube.com/playlist?list=PLoQrXDiSBWYEVkKxjyFRWkACP9LoPzKqH) I put together for the first JS assignment in my Internet Art II, where I explain all those concepts in a bit more depth. (NOTE: you'll need to have [nodejs](https://nodejs.org/) installed)
 
-**Versioning**
+## [Versioning](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/GitHub)
 
 The last thing you'll need to be comfortable with before you can get started on project tasks is [git](https://git-scm.com/downloads) and [GitHub](https://github.com/). If you've never worked with git or GitHub before, there are plenty of tutorials, guides and references online (which you are also welcome to find, read, watch, explore on your own) but I've also put together [a few tutorials](https://www.youtube.com/playlist?list=PLoQrXDiSBWYGFfbXdY55DfpyZyZavjSAz) for my Internet Art II course. For our purposes it might be best to start on [Part 2 of that playlist](https://www.youtube.com/watch?v=OszSGgrRWfg&list=PLoQrXDiSBWYGFfbXdY55DfpyZyZavjSAz&index=3) (though you are free to watch them all if you're curious).
