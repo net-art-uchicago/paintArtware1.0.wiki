@@ -5,8 +5,7 @@ In this course we'll be working together as an open source arts collective. We'l
 
 On this Wiki you'll find a collection of class notes, references and documentation. This will be updated throughout the quarter.
 
-- [class syllabus](https://netart.rocks/uchicago/artware/Collab%20Artware%20(Winter%202022).pdf)
-- [required materials](class-materials)
-- [prerequisites](prerequisites)
+- [class syllabus](https://netart.rocks/uchicago/artware/Collab%20Artware%20(Winter%202022).pdf) + [prerequisites](prerequisites) + [required materials](class-materials)
 - [A Brief Introduction to Artware (Software Art)](artware)
-
+- [They Myth of Writing Code from "Scratch"](js-libraries)
+- [Running a Local Web Server](web-servers)
