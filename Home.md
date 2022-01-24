@@ -11,3 +11,14 @@ On this Wiki you'll find a collection of class notes, references and documentati
 - [Setting up your local project](project-setup)
 - [Running a Local Web Server](web-servers)
 - [Working on Tasks](collaborative-workflow)
+
+
+Below you'll find documentation for how to use the "libraries" and "frameworks" our Artware app is being built with.
+
+- [canvas2d.js](https://github.com/net-art-uchicago/paintArtware1.0/blob/main/docs/C2D.md)
+- [Maths.js](https://github.com/nbriz/Maths)
+- artware.js
+  - [creating filters](https://github.com/net-art-uchicago/paintArtware1.0/blob/main/docs/Artware-creating-filters.md)
+  - [creating tools](https://github.com/net-art-uchicago/paintArtware1.0/blob/main/docs/Artware-creating-tools.md)
+  - creating functions
+  - creating options
