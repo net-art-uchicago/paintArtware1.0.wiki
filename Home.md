@@ -20,5 +20,5 @@ Below you'll find documentation for how to use the "libraries" and "frameworks" 
 - artware.js
   - [creating filters](https://github.com/net-art-uchicago/paintArtware1.0/blob/main/docs/Artware-creating-filters.md)
   - [creating tools](https://github.com/net-art-uchicago/paintArtware1.0/blob/main/docs/Artware-creating-tools.md)
-  - creating functions
-  - creating options
+  - [creating functions](https://github.com/net-art-uchicago/paintArtware1.0/blob/main/docs/Artware-creating-functions.md)
+  - [creating options](https://github.com/net-art-uchicago/paintArtware1.0/blob/main/docs/Artware-creating-options.md)
