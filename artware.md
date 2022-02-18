@@ -27,6 +27,8 @@ If you'd like to dive deeper, you can access an [excerpt](https://www.nettime.or
 
 - [PIXELSYNTH](https://ojack.xyz/PIXELSYNTH/) by [Olivia Jack](https://ojack.xyz/)
 
+- [ART SQOOL](http://glander.co/ART-SQOOL) by [Julian Glander](http://glander.co)
+
 - [Strike](https://amorphous.itch.io/strike) by [Amorphous](https://amorphic.space/) *see [COSA Connectors: Everest Pipkin presents Strike](https://www.youtube.com/watch?v=IotoOMkC_Ic)*
 
 - [Norman](https://www.creativeapplications.net/js/norman-webvr-tool-to-create-frame-by-frame-animations-in-3d/) by [James Paterson](https://presstube.com/hello/)
@@ -34,6 +36,8 @@ If you'd like to dive deeper, you can access an [excerpt](https://www.nettime.or
 - [Cyber Paint](https://www.creativeapplications.net/membersonly/inside-the-artists-headset-sterling-crispins-cyber-paint/) by [Sterling Crispin](http://www.sterlingcrispin.com/)
 
 - [D.dress](https://mary-huang.com/projects/ddress/ddress.html) by [Mary Huang](https://mary-huang.com/) (who also worked on [Quill](https://mary-huang.com/projects/quill/quill.html), a VR drawing/animation app similar to the two above)
+
+- [the Johnny Cash Project](http://www.aaronkoblin.com/project/johnny-cash-project/) by [Aaron Koblin](http://www.aaronkoblin.com/) and [Chris Milk](http://milk.co/)
 
 - [Zetamaze](https://brannon.online/project/zetamaze) by [Brannon Dorsey](https://brannon.online/)
 
